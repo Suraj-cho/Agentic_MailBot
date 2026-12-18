@@ -5,7 +5,9 @@
 **Autonomous Multi-Agent Email
 Response System with Contextual Intelligence**
 
-
+# Agentic MailBot
+**Autonomous Multi-Agent Email
+Response System with Contextual Intelligence**
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://tensorflow.org)
